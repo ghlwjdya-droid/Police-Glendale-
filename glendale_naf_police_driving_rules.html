@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d1b">
+<title>POLICE Glendale | Glendale NAF</title>
+<style>
+:root{--bg:#070b17;--panel:#10182a;--line:#263956;--gold:#f6c43c;--blue:#69aaff;--muted:#aab6ca}
+*{box-sizing:border-box}body{margin:0;color:#f7f8fc;background:radial-gradient(ellipse at 50% 0%,#14213d 0%,#080d1b 55%,#050812 100%);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:linear-gradient(#25344d 1px,transparent 1px),linear-gradient(90deg,#25344d 1px,transparent 1px);background-size:48px 48px}
+main{position:relative;max-width:900px;margin:auto;padding:24px 16px 60px}
+header,.panel,.hero,.section-card{border:1px solid var(--line);background:rgba(14,21,38,.92);border-radius:24px;box-shadow:0 14px 40px #0005}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;margin-bottom:32px}
+.brand{font-weight:900;font-size:clamp(22px,5vw,32px);direction:ltr}.brand span{color:var(--gold)}.shield{width:58px;height:58px;border-radius:17px;display:grid;place-items:center;border:1px solid #8d6c24;background:#332a18;font-size:30px}
+.hero{text-align:center;padding:28px 20px;margin-bottom:22px;border-color:#294a78}
+.kicker{display:inline-block;border:1px solid #31527d;border-radius:30px;padding:10px 18px;color:var(--blue);font-weight:bold;margin-bottom:22px}
+h1{font-size:clamp(30px,7vw,54px);line-height:1.35;margin:0 0 12px;font-weight:900}h1 span{color:var(--gold)}
+.subtitle{color:var(--muted);font-size:17px;line-height:1.9;margin:0}
+.credit{color:var(--gold);font-weight:bold;margin-top:14px;font-size:17px}
+.supervision{padding:22px;margin:20px 0 28px}.supervision h2{margin:0 0 18px;color:var(--gold);font-size:21px}
+.commanders{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.person{border:1px solid #34415c;border-radius:16px;padding:16px;background:#0b1222;text-align:center}
+.person b{display:block;color:var(--blue);font-size:14px;margin-bottom:9px}.person strong{font-size:18px;direction:ltr;display:block;overflow-wrap:anywhere}.person.empty strong{color:#8994a8}
+.section-title{text-align:center;color:#fff;font-size:24px;margin:32px 0 16px}
+.cards{display:grid;grid-template-columns:1fr;gap:14px}
+.section-card{padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;color:#fff;transition:.2s;border-color:#344663}
+.section-card:hover{transform:translateY(-2px);border-color:var(--gold);background:#151f34}
+.section-card .label{font-size:21px;font-weight:800}.section-card small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.arrow{font-size:28px;color:var(--gold);direction:ltr}
+.content{display:none;margin-top:12px;padding:18px;border:1px solid #31415d;border-radius:16px;background:#0a1120;color:#dbe4f4;line-height:2}
+.content.open{display:block}.content p{margin:0}
+footer{text-align:center;color:#78869d;font-size:13px;margin-top:32px}
+@media(max-width:600px){main{padding:14px 12px 40px}header{padding:14px}.commanders{grid-template-columns:1fr}.person{display:flex;justify-content:space-between;align-items:center;text-align:right;gap:12px}.person b{margin:0}.person strong{font-size:17px}.section-card .label{font-size:19px}}
+
+.micro-group{margin:4px 0 22px}.micro-group h3{color:var(--gold);font-size:19px;margin:0 0 12px}
+.command{display:flex;align-items:center;gap:10px;padding:12px;margin:9px 0;background:#111c30;border:1px solid #30415e;border-radius:13px}
+.command code{direction:rtl;text-align:right;white-space:normal;overflow-wrap:anywhere;flex:1;color:#e8eefb;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+.copy{border:1px solid #8a6a24;background:#332a18;color:#ffd35b;border-radius:9px;padding:8px 11px;font-weight:bold;cursor:pointer}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:440px;background:#0b1323}th,td{padding:11px 9px;border:1px solid #30415e;text-align:right;line-height:1.7}th{color:var(--gold);background:#1b263b}td:first-child{direction:ltr;text-align:center;white-space:nowrap}td:last-child{white-space:nowrap;color:#8fc0ff}
+@media(max-width:600px){.command{align-items:flex-start}.copy{flex-shrink:0}}
+
+
+.internal-rules h3{color:var(--gold);font-size:20px;margin:0 0 16px}
+.rule{padding:15px;margin:12px 0;background:#111c30;border:1px solid #30415e;border-right:4px solid var(--gold);border-radius:13px}
+.rule h4{color:#f4c95b;font-size:17px;margin:0 0 9px;line-height:1.7}
+.rule p{color:#e4ebf8;line-height:2;margin:0;white-space:normal}
+
+
+.police-rules h3{color:var(--gold);font-size:20px;margin:0 0 12px}
+.rules-intro{color:#b9c7dc;line-height:2;margin:0 0 16px}
+.police-rules .rule{padding:15px;margin:12px 0;background:#111c30;border:1px solid #30415e;border-right:4px solid var(--blue);border-radius:13px}
+.police-rules .rule h4{color:#f4c95b;font-size:16px;margin:0 0 9px;line-height:1.8}
+.police-rules .rule p{color:#e4ebf8;line-height:2;margin:5px 0}
+.police-rules .rule .penalty{color:#ffcf79}
+.police-rules .rule.warning{border-right-color:var(--gold);background:#292313}
+
+
+.center-policy .ban-list{{list-style:none;padding:0;margin:0;display:grid;gap:10px}}
+.center-policy .ban-list li{{display:flex;align-items:flex-start;gap:10px;padding:11px 13px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);border-right:3px solid var(--gold);border-radius:10px;line-height:1.8}}
+.center-policy .ban-marker{{flex:0 0 auto}}
+
+
+.driving-rules .speed-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 15px;margin:9px 0;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);border-right:3px solid var(--gold);border-radius:10px;line-height:1.7}
+.driving-rules .speed-row strong{white-space:nowrap;color:var(--gold)}
+@media(max-width:480px){.driving-rules .speed-row{align-items:flex-start;flex-direction:column;gap:3px}}
+
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><span>POLICE</span> Glendale 👮‍♂️</div>
+  <div class="shield" aria-hidden="true">🛡️</div>
+</header>
+
+<section class="hero">
+  <div class="kicker">● البوابة الرسمية لشرطة GLENDALE NAF</div>
+  <h1>شرطة <span>GLENDALE</span></h1>
+  <p class="subtitle">الموقع الرسمي لشرطة GLENDALE NAF</p>
+  <div class="credit">من إعداد: Ihab Gaviria</div>
+</section>
+
+<section class="panel supervision">
+  <h2>تحت إشراف</h2>
+  <div class="commanders">
+    <div class="person"><b>FG</b><strong>Mr Wael</strong></div>
+    <div class="person"><b>DFG 1</b><strong>Only Ahmed</strong></div>
+    <div class="person"><b>DFG 2</b><strong>Nirmo Dz</strong></div>
+  </div>
+</section>
+
+<h2 class="section-title">أقسام الشرطة</h2>
+<section class="cards">
+  <div>
+    <a class="section-card" href="#micro" onclick="toggleSection(event,'micro')">
+      <div><span class="label">مايكرو الفصيل</span><small>دليل المايكرو والتعليمات الصوتية</small></div><span class="arrow">←</span>
+    </a>
+    <div class="content" id="micro">
+<div class="micro-group"><h3>🎙️ أوامر المايكرو /me و /n</h3>
+<div class="command"><code>/me 1_ تحذير الشرطة هنا، إذا لم تتوقف، سأستخدم الصاعق ضدكم!!!!</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/me 2_ سيدي/سيدتي ،اخفضوا أسلحتكم وإلا سنستخدم الصاعق ضدكم!!!</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/me 3_ تواجدك لأكثر من دقيقة داخل المنطقة يتسبب في اعتقالك !! يرجى المغادرة الآن أو سوف يتم اعتقالك!!!</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/me مرحبا سيدي/سيدتي، أحتاج إلى رؤية بطاقتك التعريفية (جواز السفر، رخصة السلاح ، رخصة القيادة) ، يرجى التعاون معنا</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/me بطاقتك التعريفية نظيفة، شكرا سيدي/سيدتي على دعمكم، أتمنى لك يوما سعيدا</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/me أنا الضابط IhabGaviria سيدي/سيدتي أنا أعتقلك بسبب مخالفتك للأنظمة والقوانين السارية في الدولة. لديك الحق في التزام الصمت والحصول على محام</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/me مرحبا، أنا ضابط الشرطةIhabGaviriaكيف يمكنني مساعدتك،سيدي/سيدتي؟</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/n للانضمام إلى فصيل الشرطة: يجب أن تكون بمستوى +6 وأن يكون لديك معرفة أساسية باللغة العربية وقواعد لعب الأدوار الشائعة وأن تكون قد درست قواعد الفصيل من خادم الرسمي NA STATE ONE</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/me سأذكر مخالفتك وسبب اعتقالك</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/me هذا سبب اعتقالك والآن الى السجن</code><button class="copy" onclick="copyText(this)">نسخ</button></div>
+</div>
+<div class="micro-group"><h3>📻 أوامر الراديو</h3>
+<div class="command"><code>/flobby تسجيل دخول</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby تسجيل خروج</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby طلب اذن الصعود للطابق الثاني لإكمال مهام الدورية</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby طلب اذن دخول مكتب القائد او النواب</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby طلب دعم</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby الموقع</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby فالطريق</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby طلب وحدة نقل</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby العودة إلى المركز</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby إستجابة</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby حالة رهينة</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby إطلاق نار</code><button class="copy" onclick="copyText(this)">نسخ</button></div><div class="command"><code>/flobby الوضع آمن</code><button class="copy" onclick="copyText(this)">نسخ</button></div>
+</div>
+<div class="micro-group"><h3>👮‍♂️ المخالفات والعقوبات</h3>
+<div class="table-wrap"><table><thead><tr><th>الرمز</th><th>المخالفة</th><th>العقوبة</th><th>نسخ</th></tr></thead><tbody>
+<tr><td>1.1</td><td>الاستيلاء على مؤسسات الدولة</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>1.2</td><td>الاستيلاء على السلطة بالقوة</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>1.3</td><td>أخذ الرهائن أو الاختطاف</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>1.4</td><td>الاصطدام المميت بالمشاة</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>1.5</td><td>محاولة السرقة</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>1.6</td><td>سرقة ضابط شرطة</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>1.7</td><td>الدخول غير المنسق إلى الأراضي المحمية بالقانون</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>1.8</td><td>الاصطدام بالمشاة</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>1.9</td><td>إشهار سلاح في مكان عام</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>1.10</td><td>رشوة ضابط شرطة</td><td>20 دقيقة</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>2.1</td><td>إتلاف ممتلكات الدولة</td><td>10 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>2.2</td><td>الأضرار أو إتلاف الممتلكات الخاصة</td><td>10 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>2.3</td><td>مكالمات كاذبة للشرطة /أو خدمات الطوارئ</td><td>10 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>2.4</td><td>الفجور (تشغيل الموسيقى بعد أن يطلب منك إيقاف تشغيلها/البصق في وجه شخص ما، إلخ)</td><td>10 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>2.5</td><td>التهديد بالقتل</td><td>10 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>2.6</td><td>إهانة موظف حكومي</td><td>10 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>2.7</td><td>الابتزاز</td><td>10 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>3.1</td><td>مقاومة الاعتقال</td><td>5 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>3.2</td><td>عصيان ضابط شرطة</td><td>5 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>3.3</td><td>المساعدة في مقاومة الاعتقال</td><td>5 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>3.4</td><td>انتهاك قواعد المرور: القيادة في المسار المعاكس، الاصطدام بالأعمدة، تجاوز الإشارات الحمراء</td><td>5 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>3.5</td><td>الإعتداء على مدني بالضرب</td><td>5 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr><tr><td>3.6</td><td>رفض تقديم المستندات المطلوبة: بطاقة الهوية، ومستندات السيارة، ورخص الأسلحة</td><td>5 دقائق</td><td><button class="copy" onclick="copyViolation(this)">نسخ</button></td></tr>
+</tbody></table></div></div>
+</div>
+  </div>
+  <div>
+    <a class="section-card" href="#internal" onclick="toggleSection(event,'internal')">
+      <div><span class="label">القانون الداخلي</span><small>النظام والانضباط داخل الفصيل</small></div><span class="arrow">←</span>
+    </a>
+    <div class="content" id="internal"><div class="internal-rules"><h3>⚠️ القانون الداخلي للفصيل</h3><article class="rule"><h4>أولًا: منع التوجه إلى مكتب قائد الفصيل</h4><p>يُمنع منعًا باتًا على جميع الضباط من الرتبة 0 إلى الرتبة 9 التوجه إلى مكتب قائد الفصيل أو دخوله دون إذن مسبق. وأي مخالفة لهذا القرار تُعد تجاوزًا إداريًا يستوجب المساءلة.</p></article><article class="rule"><h4>ثانيًا: الالتزام بالتسلسل الهرمي الإداري</h4><p>يُمنع منعًا باتًا تجاوز المسؤول المباشر أو التوجه إلى قائد الفصيل أو نوابه مباشرةً لعرض المشكلات أو تقديم الشكاوى دون المرور بالتسلسل الإداري المعتمد.</p></article><article class="rule"><h4>التسلسل الإلزامي لمعالجة المشكلات</h4><p>الرتب 0–8 ← الرتبة 9 ← الرتبة 10 ← الرتبة 11 ← الرتبة 12.</p></article><article class="rule"><h4>ثالثًا: المساءلة والعقوبات</h4><p>كل ضابط يخالف هذه التعليمات، سواء بتجاوز التسلسل الهرمي أو دخول مكتب القيادة دون إذن، سيُعرّض نفسه للمساءلة وتطبيق القانون الداخلي رقم #6 وفق الإجراءات المعتمدة.</p></article><article class="rule"><h4>تحذير نهائي</h4><p>لن يُقبل الاحتجاج بالجهل بالتعليمات بعد صدور هذا التعميم، ولن يُمنح أي ضابط استثناءً من الالتزام بها.</p></article><article class="rule"><h4>نطاق الإلزام</h4><p>يُعد هذا التعميم ملزمًا لجميع الضباط من الرتبة 0 إلى الرتبة 9، ويجب التقيد به حرفيًا دون اجتهاد شخصي أو تجاوز للصلاحيات.</p></article></div></div>
+  </div>
+  <div>
+    <a class="section-card" href="#rules" onclick="toggleSection(event,'rules')">
+      <div><span class="label">قوانين الشرطة</span><small>القوانين والتعليمات الرسمية</small></div><span class="arrow">←</span>
+    </a>
+    <div class="content" id="rules"><div class="police-rules"><h3>⚠️ OneState — قواعد جماعة الشرطة</h3><p class="rules-intro">يرجى قراءة القواعد والعقوبات بعناية. كونك ضابط شرطة يتطلب الصبر والمعرفة بأسلوب اللعب التمثيلي (Roleplay).</p><article class="rule"><h4>1. اتهامات زائفة/بلا أساس ضد مدني</h4><p>إذا قام شرطي بتقييد أو سجن أو مهاجمة شخص باستخدام الصاعق الكهربائي أو السلاح دون سبب وجيه، سيتم إزالته من منصبه.</p><p class="penalty"><strong>العقوبة:</strong> فصل الضابط ومعاقبته وفقًا لقوانين الدولة.</p></article><article class="rule"><h4>2. احتجاز و/أو سجن مدني بدون سبب</h4><p>احتجاز المدني أو سجنه دون سبب وجيه.</p><p class="penalty"><strong>العقوبة:</strong> فصل الضابط ومعاقبته وفقًا لقوانين الدولة.</p></article><article class="rule"><h4>3. مهاجمة المدنيين دون سبب تمثيلي</h4><p>مهاجمة المدنيين بالأسلحة أو الأيدي أو الصاعق الكهربائي دون سبب تمثيلي.</p><p class="penalty"><strong>العقوبة:</strong> فصل الضابط.</p></article><article class="rule"><h4>4. التصرف بطريقة غير محترمة</h4><p>الوقاحة أو الإهانات أو أي سلوك غير متسامح تجاه الزملاء والمدنيين.</p><p class="penalty"><strong>العقوبة:</strong> توبيخ واحد.</p></article><article class="rule"><h4>5. استخدام القوة أو المعدات دون تحذير</h4><p>قبل إطلاق النار أو استخدام الصاعق أو الهجوم، يجب تحذير المدني بشأن ذلك. مثال: «سيدي، إذا لم تتوقف، سأستخدم الصاعق».</p><p class="penalty"><strong>العقوبة:</strong> توبيخ واحد.</p></article><article class="rule"><h4>6. عدم مراعاة التسلسل الهرمي</h4><p>عدم اتباع التسلسل الهرمي أو أوامر الرؤساء في الرتبة.</p><p class="penalty"><strong>العقوبة:</strong> توبيخ واحد.</p></article><article class="rule"><h4>7. انتهاك قوانين الدولة</h4><p>انتهاك قوانين الدولة وقواعد الخادم.</p><p class="penalty"><strong>العقوبة:</strong> توبيخ واحد + العقوبة المنصوص عليها في قانون الدولة.</p></article><article class="rule"><h4>8. استخدام مركبات الشركة لأغراض شخصية</h4><p>استخدام مركبات الشركة لأغراض شخصية.</p><p class="penalty"><strong>العقوبة:</strong> توبيخ واحد.</p></article><article class="rule"><h4>9. استخدام المركبات الشخصية لمهام الشرطة</h4><p>استخدام المركبات الشخصية لتنفيذ مهام الشرطة.</p><p class="penalty"><strong>العقوبة:</strong> توبيخ واحد.</p></article><article class="rule"><h4>10. إهانة اللاعبين أو موظفي الفصيل</h4><p>إهانة اللاعبين أو موظفي الفصيل إذا لم يكن ذلك جزءًا من التمثيل.</p><p class="penalty"><strong>العقوبة:</strong> توبيخ واحد.</p></article><article class="rule"><h4>11. الاعتقال دون إبداء السبب</h4><p>قبل اعتقال أي شخص، يجب ذكر السبب في الدردشة الصوتية أو النصية. مثال: «مرحبًا سيدي! أنت معتقل لارتكابك 3 مخالفات مدنية. لديك الحق في التزام الصمت».</p><p class="penalty"><strong>العقوبة:</strong> تحذير واحد.</p></article><article class="rule"><h4>12. عدم الرد أو المشاركة أو تنفيذ المهام</h4><p>عدم الرد على رسائل Discord، أو عدم المشاركة في أنشطة الشرطة، أو عدم تنفيذ المهام التي يطلبها فريق دعم الدولة أو قائد فصيل الشرطة.</p><p class="penalty"><strong>العقوبة:</strong> تحذير واحد.</p></article><article class="rule"><h4>13. الاعتقال دون لقطة شاشة للمخالفات</h4><p>عند البحث عن المطلوبين، يجب التقاط لقطة شاشة للأشخاص الذين لديهم مخالفات قبل البدء. هذا لصالح الضابط.</p><p class="penalty"><strong>العقوبة:</strong> تحذير واحد.</p></article><article class="rule"><h4>14. عدم تقديم معلومات حول المعتقلين</h4><p>عدم تقديم معلومات حول الأشخاص المعتقلين.</p><p class="penalty"><strong>العقوبة:</strong> تحذير واحد.</p></article><article class="rule"><h4>15. عدم لعب دور تمثيلي صحيح</h4><p>يجب تقمص شخصية الشرطي وأداء دوره بشكل صحيح. قبل الاعتقال، اذكر سبب الاعتقال وقل: «لديك الحق في التزام الصمت». استخدم عبارات الاحترام مثل «سيدي» و«من فضلك».</p><p class="penalty"><strong>العقوبة:</strong> تحذير واحد.</p></article><div class="rule warning"><h4>نظام التحذيرات والتوبيخات</h4><p>كل تحذيرين يعادلان توبيخًا واحدًا. 3 توبيخات تعني الإزالة من منصب ضابط الشرطة.</p></div></div></div>
+  </div>
+
+  <div>
+    <a class="section-card" href="#center-policy" onclick="toggleSection(event,'center-policy')">
+      <div><span class="label">سياسات المركز والممنوعات 👮‍♂️</span><small>تعليمات المستجدين من الرتبة 0 و1</small></div><span class="arrow">←</span>
+    </a>
+    <div class="content" id="center-policy">
+      <div class="internal-rules center-policy">
+        <h3>👮‍♂️ السياسات والممنوعات على المستجد (الرتبة 0+1) ⚖️</h3>
+        <ol class="ban-list">
+          <li><span class="ban-marker">🔺</span><span>القيام بعمليات اعتقال.</span></li>
+<li><span class="ban-marker">🔺</span><span>عصيان الأوامر.</span></li>
+<li><span class="ban-marker">🔺</span><span>الذهاب إلى الطابق الأول.</span></li>
+<li><span class="ban-marker">🔺</span><span>استدعاء السيارات الشخصية.</span></li>
+<li><span class="ban-marker">🔺</span><span>استدعاء دوريات من الدائرة الحمراء بالمرآب.</span></li>
+<li><span class="ban-marker">🔺</span><span>الدخول في نقاشات مع المدنيين.</span></li>
+<li><span class="ban-marker">🔺</span><span>أن تكون على تواصل مع أي أعضاء عصابة.</span></li>
+<li><span class="ban-marker">🔺</span><span>استخدام الصاعق الكهربائي ضد أي شخص.</span></li>
+<li><span class="ban-marker">🔺</span><span>استخدام أي أسلحة.</span></li>
+<li><span class="ban-marker">🔺</span><span>الذهاب للقيام بأعمال شخصية بدون إشراف.</span></li>
+<li><span class="ban-marker">🔺</span><span>القيام بجولات مع مبتدئ آخر.</span></li>
+<li><span class="ban-marker">🔺</span><span>القيام بجولات مع مدني.</span></li>
+<li><span class="ban-marker">🔺</span><span>تقييد أي شخص بالأصفاد بدون إذن.</span></li>
+<li><span class="ban-marker">🔺</span><span>القيادة بسرعة في المدينة وتجاوز الإشارات.</span></li>
+<li><span class="ban-marker">🔺</span><span>مناداة الضباط الآخرين بأي شيء آخر غير «سيدي/سيدتي».</span></li>
+<li><span class="ban-marker">🔺</span><span>عدم احترام أي شخص.</span></li>
+<li><span class="ban-marker">🔺</span><span>القيام بأي شيء غير مألوف بدون طلب الإذن.</span></li>
+<li><span class="ban-marker">🔺</span><span>الخروج من سيارة بدون إذن من الضابط المسؤول.</span></li>
+<li><span class="ban-marker">🔺</span><span>تشغيل الموسيقى عبر الميكروفون.</span></li>
+<li><span class="ban-marker">🔺</span><span>استخدام المايك أثناء حديث شخص أعلى رتبة.</span></li>
+<li><span class="ban-marker">🔺</span><span>طلب ترقيات دائمة أو زيادات في الرتبة.</span></li>
+<li><span class="ban-marker">🔺</span><span>الاستماع إلى أشخاص يتحدثون في غرفة دون طرق الباب وإعلامهم بوجودك.</span></li>
+<li><span class="ban-marker">🔺</span><span>تجاهل النداء عبر الراديو.</span></li>
+<li><span class="ban-marker">🔺</span><span>الابتعاد عن جهازك (AFK) لأكثر من 5 دقائق.</span></li>
+<li><span class="ban-marker">🔺</span><span>الذهاب إلى القاعدة العسكرية.</span></li>
+<li><span class="ban-marker">🔺</span><span>إخراج دوريتك من المسار المحدد.</span></li>
+<li><span class="ban-marker">🔺</span><span>رشوة الأعضاء بعرض المال أو ما شابه مقابل الترقيات أو الامتيازات.</span></li>
+        </ol>
+      </div>
+    </div>
+
+  <div>
+    <a class="section-card" href="#driving-rules" onclick="toggleSection(event,'driving-rules')">
+      <div><span class="label">الطرق النظامية في القيادة 🚔</span><small>حدود السرعة ⏱️</small></div><span class="arrow">←</span>
+    </a>
+    <div class="content" id="driving-rules">
+      <div class="internal-rules driving-rules">
+        <h3>الطرق النظامية في القيادة 🚔</h3>
+        <h4>حدود السرعة ⏱️</h4>
+        <div class="speed-row"><span>مرآب الشرطة &quot;طابق صفر&quot;</span><strong>25</strong></div>
+<div class="speed-row"><span>ڤينيس &quot;VENICE&quot;</span><strong>لا يزيد عن 60</strong></div>
+<div class="speed-row"><span>كامبتون &quot;CAMPTON&quot;</span><strong>بين 80-100</strong></div>
+<div class="speed-row"><span>في أماكن أخرى</span><strong>لا يزيد عن 100</strong></div>
+<div class="speed-row"><span>حد السرعة في المنطقة الخضراء</span><strong>40 ولا يتجاوز 60</strong></div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+</section>
+<footer>POLICE Glendale · Glendale NAF</footer>
+</main>
+<script>
+function toggleSection(e,id){
+  e.preventDefault();
+  const current=document.getElementById(id);
+  document.querySelectorAll('.content').forEach(el=>{if(el!==current)el.classList.remove('open')});
+  current.classList.toggle('open');
+}
+
+function copyViolation(button){
+  const cells=button.closest('tr').querySelectorAll('td');
+  const text=`${cells[0].innerText} - ${cells[1].innerText} - ${cells[2].innerText}`;
+  const done=()=>{button.textContent='تم النسخ ✓';setTimeout(()=>button.textContent='نسخ',1400)};
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(text).then(done).catch(()=>fallbackCopy(text,button));
+  }else{fallbackCopy(text,button)}
+}
+function fallbackCopy(text,button){
+  const area=document.createElement('textarea');area.value=text;document.body.appendChild(area);area.select();
+  try{document.execCommand('copy');button.textContent='تم النسخ ✓';setTimeout(()=>button.textContent='نسخ',1400)}catch(e){button.textContent='انسخ يدوياً'}area.remove();
+}
+
+function copyText(button){
+  const text=button.parentElement.querySelector('code').innerText;
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(text).then(()=>{button.textContent='تم النسخ ✓';setTimeout(()=>button.textContent='نسخ',1400)});
+  }else{
+    const area=document.createElement('textarea');area.value=text;document.body.appendChild(area);area.select();
+    try{document.execCommand('copy');button.textContent='تم النسخ ✓';setTimeout(()=>button.textContent='نسخ',1400)}catch(e){button.textContent='انسخ يدوياً'}area.remove();
+  }
+}
+
+</script>
+</body>
+</html>
